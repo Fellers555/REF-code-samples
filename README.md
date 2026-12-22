@@ -1,5 +1,7 @@
 # REF-code-samples
 Some parts of the code of Research Expeditionary Force, a top-down 3D shooter in Godot, which drive major parts of the game. These cover AI behavior and the weapon system. These files do not run standalone but they help to illustrate some of the features you can see in the gameplay demo, which is here: https://www.youtube.com/watch?v=fEul8af8hRo 
+And the game is playable here:
+https://fellers555.itch.io/research-expeditionary-force 
 
 **ENEMY_ATTACK_SUBSTATES.GD**
 This is one of 3 scripts that make up the enemy's behavior, alongside a script for their idle state and alert state. It works with the squad to decide its current role. Enemies have two squad roles, attack and cover. They request role changes through the squad, which limits how many can attack at once. The substates are attack delay, warn, hold, chase, cover, and cover-close. This script shows how enemies decide when to break off an attack, push in, or reposition while staying in cover, and how they call out information through the speech module.
